@@ -1,0 +1,14 @@
+{
+  "name": "leaflet-etudelocale",
+  "version": "1.0.0",
+  "description": "Leaflet layer for isochrones in France with the residents of each area (Étude Locale API)",
+  "main": "leaflet-etudelocale.js",
+  "files": ["leaflet-etudelocale.js"],
+  "peerDependencies": { "leaflet": "^1.9.0" },
+  "keywords": ["leaflet", "isochrone", "france", "population", "insee", "ign", "catchment-area", "travel-time", "geojson"],
+  "homepage": "https://etudelocale.github.io/leaflet-etudelocale/",
+  "repository": { "type": "git", "url": "git+https://github.com/etudelocale/leaflet-etudelocale.git" },
+  "bugs": { "url": "https://github.com/etudelocale/leaflet-etudelocale/issues" },
+  "author": "Étude Locale <contact@etudelocale.fr> (https://etudelocale.fr)",
+  "license": "MIT"
+}
